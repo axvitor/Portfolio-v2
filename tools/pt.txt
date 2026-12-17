@@ -113,16 +113,18 @@ EN: skyrocket
 PT: decolar
 EN: your company.
 PT: sua empresa.
-EN: Senior product designer making complex products clear and accessible.
-PT: Product designer sênior. Torno produtos complexos mais claros e acessíveis.
-EN: Improving conversion & retention · Open to full‑time roles
-PT: Foco em conversão e retenção · Disponível para vagas full‑time
+EN: Senior product designer with 10 years across B2B SaaS, healthtech, and digital signage.
+PT: Product designer sênior com 10 anos de experiência em SaaS B2B, healthtech e sinalização digital.
+EN: Open to full‑time roles
+PT: Disponível para vagas full‑time
 EN: About me
 PT: Sobre mim
-EN: I'm Vitor Xavier, a Senior Product Designer. For ten years I've worked where clarity is the whole job: dashboards people make decisions from, screens read from a bus stop, and design systems other teams build on.
-PT: Sou o Vitor Xavier, product designer sênior. Há dez anos trabalho em projetos onde clareza é tudo: dashboards que embasam decisões, telas digitais em ponto de ônibus e design systems.
-EN: I design for everyone who uses the product, so accessibility goes in from the start rather than being treated as an audit at the end. I judge my work by what it changes, not just by how it looks. Based in Florianópolis, Brazil, I'm looking for a full-time role on a team where that matters.
-PT: Crio designs para a maior gama de usuários que vai usar o produto, então a acessibilidade entra desde o começo, e não como uma checagem no final. Avalio o trabalho pelos dados, não só pela aparência. Moro em Florianópolis e busco uma vaga full-time.
+EN: I'm Vitor Xavier, a Senior Product Designer with 10 years of experience. I've designed everything from analytics dashboards and payment flows to mobile apps, healthcare platforms, and digital signage.
+PT: Sou o Vitor Xavier, product designer sênior com 10 anos de experiência. Já desenhei de dashboards de analytics e fluxos de pagamento a apps mobile, plataformas de saúde e sinalização digital.
+EN: I've often been the only designer on a project, which means getting involved in pretty much everything, from understanding the problem to refining the UI and working with developers on implementation. Accessibility and design systems are a big part of my work, and I use AI and code to prototype ideas quickly.
+PT: Muitas vezes fui o único designer do projeto, o que significa participar de praticamente tudo: entender o problema, refinar a UI e acompanhar os desenvolvedores na implementação. Acessibilidade e design systems são uma parte grande do meu trabalho, e uso IA e código para prototipar ideias rapidamente.
+EN: Based in Florianópolis, Brazil, I'm looking for a full-time role on a product team.
+PT: Moro em Florianópolis e busco uma vaga full-time em um time de produto.
 EN: Based
 PT: Onde estou
 EN: Florianópolis, Brazil · Working globally

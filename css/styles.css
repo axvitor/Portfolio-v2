@@ -516,7 +516,8 @@ em{ font-style:italic; color:var(--fg); }
 
 .hero__sub{
   margin:clamp(24px,3.6vh,40px) auto 0;
-  max-width:56ch;
+  max-width:78ch;
+  text-wrap:balance;   /* when it does wrap, no single word is left on a line */
   color:rgba(242,241,238,.9);
   font-size:clamp(15px,1.15vw,18.5px);
   line-height:1.6;
