@@ -497,6 +497,7 @@ em{ font-style:italic; color:var(--fg); }
     linear-gradient(100deg, #7E838A 0%, #B9BDC3 26%, #F4F3F0 50%, #FFFFFF 60%, #CDD0D4 82%, #9EA2A8 100%);
 }
 .hero__title .w{
+  background-color:#9EA2A8;   /* the sweep's last grey, so no letter can go unpainted */
   background-image:var(--metal);
   background-size:var(--lw, 100%) 100%;
   background-position:calc(var(--wx, 0px) * -1) 0;

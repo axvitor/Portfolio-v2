@@ -451,7 +451,10 @@ if (HAS_HERO){
     ws.forEach(w => w.style.setProperty('--wx', (w.offsetLeft - x0) + 'px'));
   });
   metal();
-  if (document.fonts) document.fonts.ready.then(metal);
+  /* measure again whenever a word changes size: on a resize, and when the
+     fonts land, which on a phone can be after fonts.ready has settled */
+  const sized = new ResizeObserver(metal);
+  $$('.hero__title .w').forEach(w => sized.observe(w));
   addEventListener('resize', metal, { passive: true });
 }
 
