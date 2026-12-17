@@ -120,11 +120,11 @@ PT: Disponível para vagas full‑time
 EN: About me
 PT: Sobre mim
 EN: I'm Vitor Xavier, a Senior Product Designer with 10 years of experience. I've designed everything from analytics dashboards and payment flows to mobile apps, healthcare platforms, and digital signage.
-PT: Sou o Vitor Xavier, product designer sênior com 10 anos de experiência. Já desenhei de dashboards de analytics e fluxos de pagamento a apps mobile, plataformas de saúde e sinalização digital.
+PT: Sou Vitor Xavier, Product Designer sênior com 10 anos de experiência em produtos digitais. Ao longo da minha carreira, trabalhei em projetos de diferentes áreas, desde dashboards e plataformas de pagamento até aplicativos mobile, produtos para a área da saúde e sinalização digital.
 EN: I've often been the only designer on a project, which means getting involved in pretty much everything, from understanding the problem to refining the UI and working with developers on implementation. Accessibility and design systems are a big part of my work, and I use AI and code to prototype ideas quickly.
-PT: Muitas vezes fui o único designer do projeto, o que significa participar de praticamente tudo: entender o problema, refinar a UI e acompanhar os desenvolvedores na implementação. Acessibilidade e design systems são uma parte grande do meu trabalho, e uso IA e código para prototipar ideias rapidamente.
+PT: Em muitos desses projetos, fui o único designer da equipe, participando de todas as etapas, desde entender o problema e explorar ideias até desenvolver as interfaces e acompanhar a implementação com os desenvolvedores. Também gosto de trabalhar com design systems, acessibilidade e novas formas de explorar ideias usando IA e código.
 EN: Based in Florianópolis, Brazil, I'm looking for a full-time role on a product team.
-PT: Moro em Florianópolis e busco uma vaga full-time em um time de produto.
+PT: Moro em Florianópolis, Brasil, e estou em busca de uma oportunidade para fazer parte de um time de produto.
 EN: Based
 PT: Onde estou
 EN: Florianópolis, Brazil · Working globally
