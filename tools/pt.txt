@@ -113,8 +113,10 @@ EN: skyrocket
 PT: decolar
 EN: your company.
 PT: sua empresa.
-EN: Senior product designer with 10 years across B2B SaaS, healthtech, and digital signage.
-PT: Product designer sênior com 10 anos de experiência em SaaS B2B, healthtech e sinalização digital.
+EN: Senior product designer with 10 years across
+PT: Product designer sênior com 10 anos de experiência
+EN: B2B SaaS, healthtech, and digital signage.
+PT: em SaaS B2B, healthtech e sinalização digital.
 EN: Open to full‑time roles
 PT: Disponível para vagas full‑time
 EN: About me
