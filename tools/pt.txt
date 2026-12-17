@@ -99,12 +99,12 @@ PT: Interfaces para Sinalização Digital
 # ─── home ───
 EN: Vitor Xavier — Senior Product Designer
 PT: Vitor Xavier — Product Designer Sênior
-EN: Senior product designer in Florianópolis, Brazil. Ten years and 100+ projects across transit, healthcare, marketplaces and accessibility.
-PT: Product designer sênior em Florianópolis. Dez anos de carreira e mais de 100 projetos em mobilidade urbana, saúde, marketplaces e acessibilidade.
+EN: Senior Product Designer in Florianópolis, Brazil. Ten years and 100+ projects across transit, healthcare, marketplaces and accessibility.
+PT: Product Designer Sênior em Florianópolis. Dez anos de carreira e mais de 100 projetos em mobilidade urbana, saúde, marketplaces e acessibilidade.
 EN: Ten years and 100+ projects across transit, healthcare, marketplaces and accessibility. Looking for a full-time role, and a team to build the next decade with.
 PT: Dez anos de carreira e mais de 100 projetos em mobilidade urbana, saúde, marketplaces e acessibilidade. Em busca de uma vaga full-time e de um time para construir a próxima década.
-EN: Senior product designer with ten years and 100+ projects across transit, healthcare, marketplaces and accessibility.
-PT: Product designer sênior com dez anos de carreira e mais de 100 projetos em mobilidade urbana, saúde, marketplaces e acessibilidade.
+EN: Senior Product Designer with ten years and 100+ projects across transit, healthcare, marketplaces and accessibility.
+PT: Product Designer Sênior com dez anos de carreira e mais de 100 projetos em mobilidade urbana, saúde, marketplaces e acessibilidade.
 EN: Preparing launch sequence
 PT: Preparando a decolagem
 EN: Let's
@@ -113,14 +113,14 @@ EN: skyrocket
 PT: decolar
 EN: your company.
 PT: sua empresa.
-EN: Senior product designer with 10 years across B2B SaaS, healthtech, and digital signage.
-PT: Product designer sênior com 10 anos de experiência em SaaS B2B, healthtech e sinalização digital.
+EN: Senior Product Designer with 10 years across B2B SaaS, healthtech, and digital signage.
+PT: Product Designer Sênior com 10 anos de experiência em SaaS B2B, healthtech e sinalização digital.
 EN: Open to full‑time roles
 PT: Disponível para vagas full‑time
 EN: About me
 PT: Sobre mim
 EN: I'm Vitor Xavier, a Senior Product Designer with 10 years of experience. I've designed everything from analytics dashboards and payment flows to mobile apps, healthcare platforms, and digital signage.
-PT: Sou Vitor Xavier, Product Designer sênior com 10 anos de experiência em produtos digitais. Ao longo da minha carreira, trabalhei em projetos de diferentes áreas, desde dashboards e plataformas de pagamento até aplicativos mobile, produtos para a área da saúde e sinalização digital.
+PT: Sou Vitor Xavier, Product Designer Sênior com 10 anos de experiência em produtos digitais. Ao longo da minha carreira, trabalhei em projetos de diferentes áreas, desde dashboards e plataformas de pagamento até aplicativos mobile, produtos para a área da saúde e sinalização digital.
 EN: I've often been the only designer on a project, which means getting involved in pretty much everything, from understanding the problem to refining the UI and working with developers on implementation. Accessibility and design systems are a big part of my work, and I use AI and code to prototype ideas quickly.
 PT: Em muitos desses projetos, fui o único designer da equipe, participando de todas as etapas, desde entender o problema e explorar ideias até desenvolver as interfaces e acompanhar a implementação com os desenvolvedores. Também gosto de trabalhar com design systems, acessibilidade e novas formas de explorar ideias usando IA e código.
 EN: Based in Florianópolis, Brazil, I'm looking for a full-time role on a product team.
@@ -161,8 +161,8 @@ PT: Francisco Hames, OnSign, no LinkedIn (abre em nova aba)
 # ─── careers page ───
 EN: Careers Page — Creator marketplace hiring · Vitor Xavier
 PT: Página de Carreiras — Contratações para um marketplace de criadores · Vitor Xavier
-EN: Built for a creator marketplace scaling quickly, just before a major platform pivot — a case study by Vitor Xavier, senior product designer.
-PT: Uma página de carreiras para um marketplace de criadores em plena expansão, às vésperas de um pivot — case de Vitor Xavier, product designer sênior.
+EN: Built for a creator marketplace scaling quickly, just before a major platform pivot — a case study by Vitor Xavier, Senior Product Designer.
+PT: Uma página de carreiras para um marketplace de criadores em plena expansão, às vésperas de um pivot — case de Vitor Xavier, Product Designer Sênior.
 EN: Careers Page — Creator marketplace hiring
 PT: Página de Carreiras — Contratações para um marketplace de criadores
 EN: Built for a creator marketplace scaling quickly, just before a major platform pivot.
@@ -239,8 +239,8 @@ PT: Ver versão interativa
 # ─── WCAG study ───
 EN: WCAG Study — Accessible ride-app redesign · Vitor Xavier
 PT: Estudo WCAG — Redesign acessível de app de mobilidade · Vitor Xavier
-EN: A WCAG compliant redesign of Uber, for senior users — a case study by Vitor Xavier, senior product designer.
-PT: Um redesign do Uber seguindo a WCAG, pensado para pessoas idosas — case de Vitor Xavier, product designer sênior.
+EN: A WCAG compliant redesign of Uber, for senior users — a case study by Vitor Xavier, Senior Product Designer.
+PT: Um redesign do Uber seguindo a WCAG, pensado para pessoas idosas — case de Vitor Xavier, Product Designer Sênior.
 EN: WCAG Study — Accessible ride-app redesign
 PT: Estudo WCAG — Redesign acessível de app de mobilidade
 EN: A WCAG compliant redesign of Uber, for senior users
@@ -425,8 +425,8 @@ PT: Ver próximas telas
 # ─── CreatorHub ───
 EN: CreatorHub — Creator experience marketplace · Vitor Xavier
 PT: CreatorHub — Marketplace de experiências com criadores · Vitor Xavier
-EN: A marketplace built to feel cleaner, and worth trusting with a booking — a case study by Vitor Xavier, senior product designer.
-PT: Um marketplace elegante, que passa confiança — case de Vitor Xavier, product designer sênior.
+EN: A marketplace built to feel cleaner, and worth trusting with a booking — a case study by Vitor Xavier, Senior Product Designer.
+PT: Um marketplace elegante, que passa confiança — case de Vitor Xavier, Product Designer Sênior.
 EN: CreatorHub — Creator experience marketplace
 PT: CreatorHub — Marketplace de experiências com criadores
 EN: A marketplace built to feel cleaner, and worth trusting with a booking
@@ -499,8 +499,8 @@ PT: O carrossel do hero, as fileiras de categorias e o ranking de criadores, fun
 # ─── Element dashboard ───
 EN: Element Dashboard — SaaS dashboard redesign · Vitor Xavier
 PT: Dashboard Element — Redesign de dashboard SaaS · Vitor Xavier
-EN: A dashboard refresh built around the numbers users actually needed — a case study by Vitor Xavier, senior product designer.
-PT: Um dashboard redesenhado em torno dos números que os usuários realmente precisavam — case de Vitor Xavier, product designer sênior.
+EN: A dashboard refresh built around the numbers users actually needed — a case study by Vitor Xavier, Senior Product Designer.
+PT: Um dashboard redesenhado em torno dos números que os usuários realmente precisavam — case de Vitor Xavier, Product Designer Sênior.
 EN: Element Dashboard — SaaS dashboard redesign
 PT: Dashboard Element — Redesign de dashboard SaaS
 EN: A dashboard refresh built around the numbers users actually needed
@@ -571,8 +571,8 @@ PT: Alterne entre Today, Week, Month e Year e veja o gráfico se redesenhar, pas
 # ─── Digital signage ───
 EN: Digital Signage — 40+ responsive screen apps · Vitor Xavier
 PT: Sinalização Digital — Mais de 40 apps responsivos · Vitor Xavier
-EN: 40+ responsive apps for screens of any shape — a case study by Vitor Xavier, senior product designer.
-PT: Mais de 40 apps responsivos para telas de todos os formatos — case de Vitor Xavier, product designer sênior.
+EN: 40+ responsive apps for screens of any shape — a case study by Vitor Xavier, Senior Product Designer.
+PT: Mais de 40 apps responsivos para telas de todos os formatos — case de Vitor Xavier, Product Designer Sênior.
 EN: Digital Signage — 40+ responsive screen apps
 PT: Sinalização Digital — Mais de 40 apps responsivos
 EN: 40+ responsive apps for screens of any shape
@@ -655,8 +655,8 @@ PT: formatos de tela.
 # ─── Gym&Bet ───
 EN: Gym&Bet — Fitness betting with friends · Vitor Xavier
 PT: Gym&Bet — Apostas fitness entre amigos · Vitor Xavier
-EN: Betting with friends to make fitness fun — a case study by Vitor Xavier, senior product designer.
-PT: Apostas entre amigos para deixar o treino mais divertido — case de Vitor Xavier, product designer sênior.
+EN: Betting with friends to make fitness fun — a case study by Vitor Xavier, Senior Product Designer.
+PT: Apostas entre amigos para deixar o treino mais divertido — case de Vitor Xavier, Product Designer Sênior.
 EN: Gym&Bet — Fitness betting with friends
 PT: Gym&Bet — Apostas fitness entre amigos
 EN: Betting with friends to make fitness fun
@@ -753,8 +753,8 @@ PT: Entreguei o design já com o escopo fechado para o time de engenharia, e o a
 # ─── Design system ───
 EN: Design System — Neutral, white-label ready · Vitor Xavier
 PT: Design System — Neutro e pronto para white label · Vitor Xavier
-EN: A white-label system for the entire product, designed with future-proofing in mind — a case study by Vitor Xavier, senior product designer.
-PT: Um sistema white label para todo o produto, com future proof em mente — case de Vitor Xavier, product designer sênior.
+EN: A white-label system for the entire product, designed with future-proofing in mind — a case study by Vitor Xavier, Senior Product Designer.
+PT: Um sistema white label para todo o produto, com future proof em mente — case de Vitor Xavier, Product Designer Sênior.
 EN: Design System — Neutral, white-label ready
 PT: Design System — Neutro e pronto para white label
 EN: A white-label system for the entire product, designed with future-proofing in mind.
@@ -903,8 +903,8 @@ PT: O sistema foi aprovado, implementado e ficou no ar por vários meses. Quando
 # ─── MUNI ───
 EN: MUNI — Digital signage for SF transit · Vitor Xavier
 PT: MUNI — Sinalização digital para o transporte público de SF · Vitor Xavier
-EN: Digital signage for San Francisco's transit riders — a case study by Vitor Xavier, senior product designer.
-PT: Sinalização digital para quem usa o transporte público de San Francisco — case de Vitor Xavier, product designer sênior.
+EN: Digital signage for San Francisco's transit riders — a case study by Vitor Xavier, Senior Product Designer.
+PT: Sinalização digital para quem usa o transporte público de San Francisco — case de Vitor Xavier, Product Designer Sênior.
 EN: MUNI — Digital signage for SF transit
 PT: MUNI — Sinalização digital para o transporte público de SF
 EN: Digital signage for San Francisco's transit riders
